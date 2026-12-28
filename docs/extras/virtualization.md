@@ -183,6 +183,9 @@ two machines with the same one can't share a network.
 - Guests have to start in legacy BIOS mode, which is what QEMU does by default.
   UEFI firmware doesn't work with NVMM when it is set up in the usual way.
 - QEMU from packages has no SPICE support. Use a window or VNC.
+- DragonFly BSD 6.4 as a guest can corrupt the memory of its programs when several
+  processors are busy, for example in a parallel build. Giving it a single
+  processor, with `-smp 1`, should avoid it.
 
 ## Run DragonFly BSD in a virtual machine
 
