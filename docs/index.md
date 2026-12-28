@@ -1,25 +1,48 @@
-# DragonFly BSD documentation (BETA)
+---
+hide:
+  - navigation
+  - toc
+---
 
-Welcome! This site is a work in progress: it aims to provide short, up-to-date
-guides for DragonFly BSD.
+<div class="hero" markdown>
+![](assets/images/dragonfly.svg)
+<div markdown>
+# DragonFly BSD documentation
 
-## Start here
+Short, up-to-date guides for DragonFly BSD. This site is still in beta.
 
-- [Introduction](user-guide/intro.md): what DragonFly BSD is and what it offers.
-- [Downloading](user-guide/download.md): get the current release
-  ({{ release }}), a development snapshot or the source code.
-- [Installation](user-guide/install.md): install it on a disk, step by step.
-- [Installing software](user-guide/install-software.md): use packages, or build
-  from source.
+[Download {{ release }}](user-guide/download.md){ .md-button .md-button--primary }
+[Install it](user-guide/install.md){ .md-button }
+</div>
+</div>
 
-## Not covered here yet
+<div class="grid cards" markdown>
 
-The [project wiki](https://www.dragonflybsd.org/docs/) has more material,
-including a [handbook](https://www.dragonflybsd.org/docs/handbook/), although
-some of it is out of date. The [manual pages](https://man.dragonflybsd.org/) are
-also available online.
+-   :material-information-outline:{ .lg .middle } **[Introduction](user-guide/intro.md)**
 
-## Help improve it
+    What DragonFly BSD is and what it offers.
 
-Corrections and new pages are welcome. See
+-   :material-download:{ .lg .middle } **[Downloading](user-guide/download.md)**
+
+    Get the current release, a development snapshot or the source code.
+
+-   :material-harddisk:{ .lg .middle } **[Installation](user-guide/install.md)**
+
+    Install it on a disk, step by step, with screenshots.
+
+-   :material-package-variant:{ .lg .middle } **[Installing software](user-guide/install-software.md)**
+
+    Use packages, or build from source.
+
+-   :material-book-open-variant:{ .lg .middle } **[Handbook](https://www.dragonflybsd.org/docs/handbook/)**
+
+    More topics, on the project wiki. Some of it is out of date.
+
+-   :material-console:{ .lg .middle } **[Manual pages](https://man.dragonflybsd.org/)**
+
+    The reference for every command, online.
+
+</div>
+
+Corrections and new pages are welcome: see
 [how to contribute](about.md#how-to-contribute).

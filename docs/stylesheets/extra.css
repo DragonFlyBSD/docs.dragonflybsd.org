@@ -4,3 +4,44 @@
 .md-header__button.md-logo svg {
   height: 1.8rem;
 }
+
+/* Colours of the DragonFly logo. The theme's black palette has blue links. */
+[data-md-color-scheme="default"][data-md-color-primary="black"] {
+  --md-typeset-a-color: #3b7300;
+  --md-accent-fg-color: #2c5600;
+}
+[data-md-color-scheme="slate"][data-md-color-primary="black"] {
+  --md-typeset-a-color: #b7e600;
+  --md-accent-fg-color: #c7fa00;
+}
+.md-typeset .md-button--primary,
+.md-typeset .md-button--primary:is(:focus, :hover) {
+  background-color: #c7fa00;
+  border-color: #c7fa00;
+  color: #171b18;
+}
+.md-typeset .md-button--primary:is(:focus, :hover) {
+  background-color: #b2e000;
+  border-color: #b2e000;
+}
+
+/* Home page */
+.md-typeset .hero {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin: 0 0 1.2rem;
+}
+.md-typeset .hero img { width: 8rem; flex: none; }
+.md-typeset .hero h1 { margin: 0 0 .4rem; font-weight: 700; color: inherit; }
+.md-typeset .hero .md-button { margin: .3rem .3rem 0 0; }
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .hero { flex-direction: column; align-items: flex-start; gap: .4rem; }
+  .md-typeset .hero img { width: 5rem; }
+}
+
+/* Screenshots */
+.md-typeset img[src*="images/install/"] {
+  border-radius: .2rem;
+  box-shadow: var(--md-shadow-z2);
+}
