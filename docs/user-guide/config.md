@@ -120,6 +120,8 @@ Apply the change:
 resolvconf -u
 ```
 
+An upgrade of the system replaces this file, so add the line again afterwards.
+
 ### Host name
 
 Set it in `rc.conf`:
