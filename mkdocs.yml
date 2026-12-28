@@ -5,7 +5,7 @@ repo_name: DragonFlyBSD/DragonFlyBSD
 repo_url: https://github.com/DragonFlyBSD/DragonFlyBSD
 edit_uri: https://github.com/DragonFlyBSD/docs.dragonflybsd.org/edit/master/docs/
 
-copyright: Copyright &copy; 2021 DragonFly BSD
+copyright: Copyright &copy; 2021-2026 DragonFly BSD
 
 theme:
   name: material
