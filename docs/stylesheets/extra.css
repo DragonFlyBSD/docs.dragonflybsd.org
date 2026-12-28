@@ -1,0 +1,6 @@
+/* The DragonFly logo is a detailed image; Material's default 24px header
+   logo makes it hard to recognise. */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.8rem;
+}
