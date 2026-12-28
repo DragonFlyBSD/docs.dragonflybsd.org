@@ -8,13 +8,13 @@ guides for DragonFly BSD.
 - [Introduction](user-guide/intro.md): what DragonFly BSD is and what it offers.
 - [Downloading](user-guide/download.md): get the current release
   ({{ release }}), a development snapshot or the source code.
+- [Installation](user-guide/install.md): install it on a disk, step by step.
 
 ## Not covered here yet
 
 The [project wiki](https://www.dragonflybsd.org/docs/) has more material,
 although some of it is out of date:
 
-- [Installation](https://www.dragonflybsd.org/docs/handbook/Installation/)
 - [Installing software with DPorts and pkg](https://www.dragonflybsd.org/docs/howtos/DPortsUsage/)
 - [Handbook](https://www.dragonflybsd.org/docs/handbook/)
 

@@ -65,6 +65,8 @@ Then uncompress the image:
 bunzip2 dfly-x86_64-{{ release }}_REL.img.bz2
 ```
 
+The [installation guide](install.md) explains what to do with it.
+
 ## Mirrors
 
 A mirror close to you may be faster. Depending on the mirror, it may carry:
