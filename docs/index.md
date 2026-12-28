@@ -10,6 +10,7 @@ hide:
 # DragonFly BSD documentation
 
 Short, up-to-date guides for DragonFly BSD. This site is still in beta.
+New here? Read the [introduction](user-guide/intro.md).
 
 [Download {{ release }}](user-guide/download.md){ .md-button .md-button--primary }
 [Install it](user-guide/install.md){ .md-button }
@@ -17,10 +18,6 @@ Short, up-to-date guides for DragonFly BSD. This site is still in beta.
 </div>
 
 <div class="grid cards" markdown>
-
--   :material-information-outline:{ .lg .middle } **[Introduction](user-guide/intro.md)**
-
-    What DragonFly BSD is and what it offers.
 
 -   :material-download:{ .lg .middle } **[Downloading](user-guide/download.md)**
 
@@ -37,6 +34,10 @@ Short, up-to-date guides for DragonFly BSD. This site is still in beta.
 -   :material-package-variant:{ .lg .middle } **[Installing software](user-guide/install-software.md)**
 
     Use packages, or build from source.
+
+-   :material-update:{ .lg .middle } **[Upgrading](extras/upgrade.md)**
+
+    Install the latest fixes, or move to a new release.
 
 -   :material-book-open-variant:{ .lg .middle } **More documentation**
 

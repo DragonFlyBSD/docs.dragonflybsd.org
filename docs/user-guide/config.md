@@ -380,6 +380,7 @@ The space is freed by the cleanup that runs every night.
 ## More information
 
 - [Install software](install-software.md) with `pkg`.
+- [Upgrade the system](../extras/upgrade.md).
 - Manual pages:
   [rc.conf](https://man.dragonflybsd.org/?command=rc.conf&section=5),
   [periodic.conf](https://man.dragonflybsd.org/?command=periodic.conf&section=5),

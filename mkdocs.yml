@@ -88,6 +88,7 @@ nav:
     - Configuration: user-guide/config.md
     - Installing software: user-guide/install-software.md
   - Next steps:
+    - Upgrading: extras/upgrade.md
     - Virtualization: extras/virtualization.md
   - More documentation:
     - Manual pages: man-pages.md
