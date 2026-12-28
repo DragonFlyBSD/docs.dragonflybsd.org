@@ -50,6 +50,11 @@ theme:
   logo: assets/images/dragonfly.svg
   favicon: assets/images/favicon.ico
 
+plugins:
+  - search
+  # Copies the fonts into the site, so that browsers don't contact Google
+  - privacy
+
 extra_css:
   - stylesheets/extra.css
 
