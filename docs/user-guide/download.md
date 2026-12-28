@@ -1,5 +1,8 @@
 # Obtaining DragonFly BSD
 
+Where to get the installation images, the development snapshots and the source
+code.
+
 ## Versions available
 
 DragonFly BSD has two versions available:

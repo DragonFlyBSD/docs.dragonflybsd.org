@@ -40,6 +40,18 @@
   .md-typeset .hero img { width: 5rem; }
 }
 
+/* Added by hooks/reading.py */
+.md-typeset .reading-time {
+  margin-top: -1.2rem;
+  color: var(--md-default-fg-color--light);
+  font-size: .7rem;
+}
+
+/* Not in link previews */
+.md-tooltip2 .reading-time {
+  display: none;
+}
+
 /* Screenshots */
 .md-typeset img[src*="images/install/"] {
   border-radius: .2rem;

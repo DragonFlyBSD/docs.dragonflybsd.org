@@ -1,3 +1,7 @@
+---
+status: new
+---
+
 # Installing software
 
 Third-party software for DragonFly BSD comes from **DPorts**, a collection based
@@ -130,7 +134,7 @@ it. Create `/usr/local/etc/pkg/repos/local.conf` instead, which `pkg` reads afte
 it. Turn off the main server, called `Avalon`, and turn on another one by its
 name in the list. For example, for the mirror in Denmark:
 
-```
+``` { .yaml title="/usr/local/etc/pkg/repos/local.conf" }
 Avalon: { enabled: no }
 Aalborg: { enabled: yes }
 ```
@@ -153,7 +157,7 @@ online.
     The project also runs a service that sends `pkg` to mirrors near you. To use
     it, put this in `local.conf`:
 
-    ```
+    ``` { .yaml title="/usr/local/etc/pkg/repos/local.conf" }
     Avalon: { enabled: no }
     AUTO: {
         url: "https://pkg.dragonflybsd.org/pkg/${ABI}/LATEST",
@@ -254,7 +258,7 @@ of memory and disk space.
    `/usr/local/etc/pkg/repos/local.conf`. The higher priority makes `pkg` prefer
    your packages to the official ones:
 
-    ```
+    ``` { .yaml title="/usr/local/etc/pkg/repos/local.conf" }
     Local: {
         url: "file:///build/synth/live_packages",
         priority: 10,

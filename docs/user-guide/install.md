@@ -1,3 +1,7 @@
+---
+status: new
+---
+
 # Installation
 
 This guide installs DragonFly BSD on a whole disk with the text-mode installer

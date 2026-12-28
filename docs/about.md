@@ -55,6 +55,11 @@ This documentation is still in its early stages.
 7. Open a [pull request](https://github.com/DragonFlyBSD/docs.dragonflybsd.org/pulls)
    on GitHub.
 
+## Explaining a term
+
+Terms in `includes/glossary.md` get an explanation when the reader hovers over
+them, on every page. To add one, add a line to that file.
+
 ## Updating the release version
 
 Pages do not spell out the current release number. They use a placeholder that
