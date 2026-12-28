@@ -15,7 +15,6 @@ theme:
     - content.tabs.link
     - content.tooltips
     - navigation.footer
-    - navigation.indexes
     - navigation.instant
     - navigation.instant.prefetch
     - navigation.instant.progress
@@ -28,6 +27,7 @@ theme:
     - search.share
     - search.suggest
     - toc.follow
+    - toc.integrate
   palette:
     - media: "(prefers-color-scheme)"
       primary: black

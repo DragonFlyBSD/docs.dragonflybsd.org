@@ -40,6 +40,12 @@
   .md-typeset .hero img { width: 5rem; }
 }
 
+/* The sections are in the left panel, so there is no right column: keep the
+   lines short enough to read. The home page has no left panel. */
+.md-sidebar--primary:not([hidden]) ~ .md-content .md-content__inner {
+  max-width: 40rem;
+}
+
 /* Added by hooks/reading.py */
 .md-typeset .reading-time {
   margin-top: -1.2rem;
