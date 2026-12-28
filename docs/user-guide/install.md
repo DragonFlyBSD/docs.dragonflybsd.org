@@ -265,8 +265,7 @@ your user.
 
 ## Next steps
 
-- [Install software](https://www.dragonflybsd.org/docs/howtos/DPortsUsage/) with
-  `pkg` (project wiki).
+- [Install software](install-software.md) with `pkg`.
 - Read the [handbook](https://www.dragonflybsd.org/docs/handbook/) (project
   wiki).
 - To partition by hand or share the disk with another system, see
