@@ -53,7 +53,12 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+hooks:
+  - hooks/release.py
+
 extra:
+  # Current release: pages use it as {{ release }}, see hooks/release.py
+  release: "6.4.2"
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/DragonFlyBSD

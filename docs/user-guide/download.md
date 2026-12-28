@@ -1,56 +1,109 @@
-# Obtaining DragonFly BSD assets
+# Obtaining DragonFly BSD
 
 ## Versions available
 
 DragonFly BSD has two versions available:
 
-- **RELEASE**: Typically this is the recommended version to run for
-regular users. It is supposed to be stable and receives fixes when
-needed, i.e. patches for security, stability and sometimes, although
-less often, features.
+- **RELEASE**: The recommended version for most users. It is meant to be
+stable and receives fixes when needed, i.e. patches for security, stability
+and sometimes, although less often, features.
 
-- **Bleeding-edge**: This version receives all the ongoing development thus,
-at times, it is less stable and can produce more crashes. This version is
-recommended for developers.
+- **Bleeding-edge**: Snapshots of the ongoing development. At times they are
+less stable and can crash more often. This version is recommended for
+developers.
 
-## Type of content
+DragonFly BSD runs on 64-bit x86 (x86_64) machines only.
 
-Every mirror may have the following content:
+## Choosing an image
 
-- DPorts binary packages.
-- Release ISOs and images.
-- Snapshot ISO, images and kernels.
-- Git source code repositories.
+- **IMG**: write it to a USB flash drive. This is the usual choice for a
+physical machine.
+- **ISO**: burn it to a DVD or attach it to a virtual machine.
 
-The complete list of mirrors is [here](https://www.dragonflybsd.org/mirrors/).
+Both are live systems: they boot without touching your disks. Log in as `root`
+(no password) to try DragonFly BSD on your hardware, or as `installer` to start
+the installer.
 
 ## Official downloads
 
-Select the version you want to want to download, according to your needs:
+### RELEASE
 
-[RELEASE 6.4.0 ISO (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/iso-images/dfly-x86_64-6.4.0_REL.iso.bz2){ .md-button .md-button--primary } [RELEASE 6.4.0 IMG (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/iso-images/dfly-x86_64-6.4.0_REL.img.bz2){ .md-button .md-button--primary }
+[RELEASE {{ release }} IMG (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/iso-images/dfly-x86_64-{{ release }}_REL.img.bz2){ .md-button .md-button--primary } [RELEASE {{ release }} ISO (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/iso-images/dfly-x86_64-{{ release }}_REL.iso.bz2){ .md-button .md-button--primary }
 
-MD5 sums for RELEASE are [here](https://avalon.dragonflybsd.org/iso-images/md5.txt).
+Uncompressed images and older releases are in the
+[release directory](https://avalon.dragonflybsd.org/iso-images/). See also the
+[release notes](https://www.dragonflybsd.org/releases/).
 
-[BLEEDING-EDGE ISO (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/snapshots/x86_64/DragonFly-x86_64-LATEST-ISO.iso.bz2){ .md-button .md-button--primary } [BLEEDING-EDGE IMG (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/snapshots/x86_64/DragonFly-x86_64-LATEST-IMG.img.bz2){ .md-button .md-button--primary }
+### Bleeding-edge
 
-We don't provide MD5 sums for Bleeding-edge at the moment, but we will!
+[BLEEDING-EDGE IMG (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/snapshots/x86_64/DragonFly-x86_64-LATEST-IMG.img.bz2){ .md-button .md-button--primary } [BLEEDING-EDGE ISO (bz2) :fontawesome-solid-download:](https://avalon.dragonflybsd.org/snapshots/x86_64/DragonFly-x86_64-LATEST-ISO.iso.bz2){ .md-button .md-button--primary }
 
-## Getting source code
+## Checking the download
+
+Compute the MD5 checksum of the file you downloaded:
+
+=== "DragonFly BSD, FreeBSD, macOS"
+
+    ```sh
+    md5 dfly-x86_64-{{ release }}_REL.img.bz2
+    ```
+
+=== "Linux"
+
+    ```sh
+    md5sum dfly-x86_64-{{ release }}_REL.img.bz2
+    ```
+
+Compare the result with the line for that file in
+[md5.txt](https://avalon.dragonflybsd.org/iso-images/md5.txt). If they differ,
+download the file again. There are no published checksums for the bleeding-edge
+images.
+
+Then uncompress the image:
+
+```sh
+bunzip2 dfly-x86_64-{{ release }}_REL.img.bz2
+```
+
+## Mirrors
+
+A mirror close to you may be faster. Depending on the mirror, it may carry:
+
+- DPorts binary packages.
+- Release ISOs and images.
+- Snapshot ISOs, images and kernels.
+- Git source code repositories.
+
+See the [complete list of mirrors](https://www.dragonflybsd.org/mirrors/).
+
+## Getting the source code
 
 ### Base and kernel
 
-DragonFly BSD uses git for the code repository and the main repository is
-self-hosted here:
+DragonFly BSD uses git and hosts its own main repository:
 
-* Main repository: [git://crater.dragonflybsd.org/dragonfly.git](git://crater.dragonflybsd.org/dragonfly.git)
-* Main mirror: [git://avalon.dragonflybsd.org/dragonfly.git](git://avalon.dragonflybsd.org/dragonfly.git)
-* GitHub mirror: [https://github.com/DragonFlyBSD/DragonFlyBSD.git](https://github.com/DragonFlyBSD/DragonFlyBSD.git)
+```sh
+git clone git://crater.dragonflybsd.org/dragonfly.git
+```
+
+The same repository is available from the main mirror:
+
+```sh
+git clone git://avalon.dragonflybsd.org/dragonfly.git
+```
+
+And from [GitHub](https://github.com/DragonFlyBSD/DragonFlyBSD):
+
+```sh
+git clone https://github.com/DragonFlyBSD/DragonFlyBSD.git
+```
 
 ### DPorts and DeltaPorts
 
-The main repositories for DPorts and DeltaPorts is currently hosted in
-[GitHub](https://github.com).
+The main repositories for [DPorts](https://github.com/DragonFlyBSD/DPorts) and
+[DeltaPorts](https://github.com/DragonFlyBSD/DeltaPorts) are hosted on GitHub:
 
-* [https://github.com/DragonFlyBSD/DPorts.git](https://github.com/DragonFlyBSD/DPorts.git)
-* [https://github.com/DragonFlyBSD/DeltaPorts.git](https://github.com/DragonFlyBSD/DeltaPorts.git)
+```sh
+git clone https://github.com/DragonFlyBSD/DPorts.git
+git clone https://github.com/DragonFlyBSD/DeltaPorts.git
+```
