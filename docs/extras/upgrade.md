@@ -185,6 +185,62 @@ Then reboot, so that nothing keeps running from the old packages.
 
 After fixes for the same release, a normal `pkg upgrade` is enough.
 
+### Databases and Python programs
+
+If your packages are from before November 2026, these need some extra steps.
+
+#### PostgreSQL
+
+The packages of other programs that use PostgreSQL now need version 18. If you
+have an older server, `pkg` may remove it to make room. The data stays on the
+disk, but version 18 can't read it, so save it **before** you upgrade the
+packages:
+
+```sh
+pg_dumpall -U postgres > /root/pg-dumpall.sql
+service postgresql stop
+```
+
+Don't use `pkg lock` to keep the old server: the upgrade then stops halfway.
+
+After the upgrade, install version 18 and load the data:
+
+```sh
+pkg install postgresql18-server
+service postgresql initdb
+service postgresql start
+psql -U postgres -f /root/pg-dumpall.sql postgres
+```
+
+#### MySQL
+
+MySQL 8.0 stays on 8.0 and keeps its data. To be safe, save the data and stop the
+server before you upgrade the packages:
+
+```sh
+mysqldump -u root -p --all-databases > /root/mysql-all.sql
+service mysql-server stop
+```
+
+Start it again afterwards with `service mysql-server start`.
+
+#### Python programs
+
+The default Python is now 3.12. Programs installed as `py311-` packages are not
+moved to it, and some stop working. List the ones you have:
+
+```sh
+pkg info -x '^py311-'
+```
+
+Install the new version of the programs you use, for example Certbot, and then
+remove what is no longer needed:
+
+```sh
+pkg install py312-certbot
+pkg autoremove
+```
+
 ### Remove old libraries
 
 The upgrade keeps some libraries that the new system no longer uses, in case your
