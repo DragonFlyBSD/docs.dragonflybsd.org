@@ -30,17 +30,19 @@ Short, up-to-date guides for DragonFly BSD. This site is still in beta.
 
     Install it on a disk, step by step, with screenshots.
 
+-   :material-cog:{ .lg .middle } **[Configuration](user-guide/config.md)**
+
+    Network, Wi-Fi, users, clock, language and automatic snapshots.
+
 -   :material-package-variant:{ .lg .middle } **[Installing software](user-guide/install-software.md)**
 
     Use packages, or build from source.
 
--   :material-book-open-variant:{ .lg .middle } **[Handbook](https://www.dragonflybsd.org/docs/handbook/)**
+-   :material-book-open-variant:{ .lg .middle } **More documentation**
 
-    More topics, on the project wiki. Some of it is out of date.
-
--   :material-console:{ .lg .middle } **[Manual pages](https://man.dragonflybsd.org/)**
-
-    The reference for every command, online.
+    The [manual pages](https://man.dragonflybsd.org/), and the project wiki's
+    [handbook](https://www.dragonflybsd.org/docs/handbook/), which is partly out
+    of date.
 
 </div>
 

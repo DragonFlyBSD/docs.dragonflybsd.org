@@ -269,6 +269,7 @@ your user.
 
 ## Next steps
 
+- [Configure the system](config.md): Wi-Fi, users, automatic snapshots.
 - [Install software](install-software.md) with `pkg`.
 - Read the [handbook](https://www.dragonflybsd.org/docs/handbook/) (project
   wiki).
